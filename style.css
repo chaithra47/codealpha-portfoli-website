@@ -1,0 +1,197 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f4f4f4;
+    color:#333;
+}
+
+header{
+    background:#222;
+    color:white;
+    position:fixed;
+    width:100%;
+    top:0;
+    z-index:1000;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 10%;
+}
+
+.logo{
+    font-size:28px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#00bcd4;
+}
+
+.home{
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    min-height:100vh;
+    padding:120px 10%;
+    flex-wrap:wrap;
+}
+
+.text{
+    max-width:500px;
+}
+
+.text h1{
+    font-size:45px;
+}
+
+.text span{
+    color:#00bcd4;
+}
+
+.text h3{
+    margin:15px 0;
+}
+
+.text p{
+    line-height:1.8;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 30px;
+    background:#00bcd4;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#0097a7;
+}
+
+.image img{
+    width:300px;
+    height:300px;
+    border-radius:50%;
+    object-fit:cover;
+    box-shadow:0 0 20px rgba(0,0,0,.3);
+}
+
+section{
+    padding:80px 10%;
+}
+
+section h2{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:35px;
+}
+
+.skill-box,
+.project-box{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.card,
+.project{
+    background:white;
+    padding:30px;
+    width:220px;
+    text-align:center;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.card:hover,
+.project:hover{
+    transform:translateY(-10px);
+}
+
+.card i{
+    font-size:45px;
+    color:#00bcd4;
+    margin-bottom:15px;
+}
+
+#contact{
+    text-align:center;
+}
+
+.social{
+    margin-top:20px;
+}
+
+.social a{
+    font-size:30px;
+    color:#333;
+    margin:0 15px;
+    transition:.3s;
+}
+
+.social a:hover{
+    color:#00bcd4;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+
+nav{
+    flex-direction:column;
+}
+
+nav ul{
+    margin-top:15px;
+}
+
+.home{
+    flex-direction:column;
+    text-align:center;
+}
+
+.image img{
+    margin-top:30px;
+    width:220px;
+    height:220px;
+}
+
+.text h1{
+    font-size:35px;
+}
+
+}
